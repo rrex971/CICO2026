@@ -11,7 +11,6 @@ let context;
 let signature;
 let previousPickCount = -1;
 let twitch;
-let previewChat;
 
 const easeOut = 'cubic-bezier(.16, 1, .3, 1)';
 const pulseEase = 'cubic-bezier(0, .55, .45, 1)';
@@ -184,11 +183,10 @@ async function start() {
     try {
         context = await CICOBroadcast.open(render);
         ui.prepend(view.header('Mappool', context.pool.round, () => dispatch({ type: 'reset' })));
-        if (context.preview) {
-            view.appendChat(twitchChat, 'catch_fan', 'Ready for the next pick!', {}, true);
-            view.appendChat(twitchChat, 'viewer', 'Kappa', { emotes: '25:0-4' }, true);
-            if (context.params.get('motion') !== '0') previewChat = setInterval(() => view.appendChat(twitchChat, 'viewer', 'Kappa', { emotes: '25:0-4' }, true), 5500);
-        } else twitch = CICOTwitch.connect(CICO2026.match.channel, (name, message, tags) => view.appendChat(twitchChat, name, message, tags, true));
+        twitch = view.twitchChatFeed(twitchChat, context, [
+            ['catch_fan', 'Ready for the next pick!'],
+            ['viewer', 'Kappa', { emotes: '25:0-4' }]
+        ]);
         window.CICOScene = { get context() { return context; }, dispatch };
     } catch (error) {
         ui.prepend(view.header('Mappool', CICO2026.round));
@@ -198,5 +196,5 @@ async function start() {
 }
 
 addEventListener('resize', scale);
-addEventListener('pagehide', () => { clearInterval(previewChat); twitch?.close(); });
+addEventListener('pagehide', () => { twitch?.close(); });
 start();

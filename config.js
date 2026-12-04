@@ -1,10 +1,11 @@
 window.CICO2026 = {
-    round: 'Semifinals',
-    defaultRound: 'semifinals',
-    showcaseRound: 'semifinals',
+    round: 'Finals',
+    defaultRound: 'finals',
+    showcaseRound: 'finals',
     poolSource: '../mappools.json',
     tournamentSource: 'https://wybin.xyz/api/v1/tournament/cico2026',
     seedReveal: { qualifiedSeeds: 32, eliminatedPageSize: 16 },
+    alternateTwitchChannel: 'customallosu',
     startingSoon: { minutes: 5, channel: 'osucatchid', video: '../assets/starting-soon.mp4' },
     match: { bestOf: 9, bans: 1, channel: 'osucatchid', profileSource: '../qualifier-seeds.json', matchSource: '../matches.json' },
     gameplayClients: [

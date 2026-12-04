@@ -234,6 +234,27 @@ window.CICOMatchView = (() => {
         rows.animate([{ transform: `translateY(${Math.max(0, height - previous) / scale}px)` }, { transform: 'translateY(0)' }], { duration: 180, easing: ease });
     }
 
+    function twitchChatFeed(element, {preview, params}, previewMessages) {
+        const rows = element.querySelector('.chat-rows');
+        const onMessage = (name, message, tags = {}) => appendChat(element, name, message, tags, true);
+        const previewEmote = () => onMessage('viewer', 'Kappa', { emotes: '25:0-4' });
+        const chat = CICOTwitch.switchablePanel(element, {
+            primary: CICO2026.match.channel,
+            alternate: CICO2026.alternateTwitchChannel,
+            preview,
+            onChannelChange() {
+                rows.getAnimations().forEach(animation => animation.cancel());
+                rows.replaceChildren();
+                if (preview) previewMessages.forEach(message => onMessage(...message));
+            },
+            onMessage
+        });
+        const timer = preview && params.get('motion') !== '0'
+            ? setInterval(previewEmote, 5500)
+            : null;
+        return { close() { clearInterval(timer); chat.close(); } };
+    }
+
     function gameChatFeed(element) {
         let chatLength = 0;
         let chatLast = '';
@@ -252,5 +273,5 @@ window.CICOMatchView = (() => {
     }
 
 
-    return { node, setText, number, header, playerPanel, updateAvatar, updatePlayer, mapPanel, updateMap, badgeIcon, logPanel, updateLog, chatPanel, appendChat, gameChatFeed };
+    return { node, setText, number, header, playerPanel, updateAvatar, updatePlayer, mapPanel, updateMap, badgeIcon, logPanel, updateLog, chatPanel, appendChat, twitchChatFeed, gameChatFeed };
 })();

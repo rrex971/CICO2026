@@ -45,10 +45,6 @@ function appendMessage(name, message, tags = {}) {
 }
 
 function startChat() {
-    if (!preview) {
-        connection = CICOTwitch.connect(settings.channel, appendMessage);
-        return;
-    }
     const messages = [
         ['catch_fan', 'Ready for the next round!'],
         ['a_very_long_viewer_username', 'Good luck everyone'],
@@ -56,9 +52,20 @@ function startChat() {
         ['spectator', 'The stream is looking sweet'],
         ['another_viewer', 'CICO2026 lets go!']
     ];
-    for (const message of messages) appendMessage(...message);
     let index = 0;
-    previewTimer = setInterval(() => appendMessage(...messages[index++ % messages.length]), 4200);
+    connection = CICOTwitch.switchablePanel(feed.closest('.chat-panel'), {
+        primary: settings.channel,
+        alternate: CICO2026.alternateTwitchChannel,
+        preview,
+        onChannelChange() {
+            feed.getAnimations().forEach(animation => animation.cancel());
+            feed.replaceChildren();
+            index = 0;
+            if (preview) for (const message of messages) appendMessage(...message);
+        },
+        onMessage: appendMessage
+    });
+    if (preview) previewTimer = setInterval(() => appendMessage(...messages[index++ % messages.length]), 4200);
 }
 
 window.addEventListener('resize', fitOverlay);

@@ -1590,5 +1590,161 @@
                 }
             ]
         }
+    ],
+    "finals": [
+        {
+            "id": "13129",
+            "label": "57",
+            "players": [
+                {
+                    "id": 2956936,
+                    "name": "- N a g i -",
+                    "country": "CN",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 1177233,
+                    "name": "eauikk",
+                    "country": "TW",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13128",
+            "label": "58",
+            "players": [
+                {
+                    "id": 5297904,
+                    "name": "Boltico",
+                    "country": "PE",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 2389481,
+                    "name": "Aryssiel",
+                    "country": "CL",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13130",
+            "label": "59A",
+            "players": [
+                {
+                    "id": 5297904,
+                    "name": "Boltico",
+                    "country": "PE",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 2956936,
+                    "name": "- N a g i -",
+                    "country": "CN",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13131",
+            "label": "59B",
+            "players": [
+                {
+                    "id": 5297904,
+                    "name": "Boltico",
+                    "country": "PE",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 1177233,
+                    "name": "eauikk",
+                    "country": "TW",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13132",
+            "label": "59C",
+            "players": [
+                {
+                    "id": 2389481,
+                    "name": "Aryssiel",
+                    "country": "CL",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 2956936,
+                    "name": "- N a g i -",
+                    "country": "CN",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13133",
+            "label": "59D",
+            "players": [
+                {
+                    "id": 2389481,
+                    "name": "Aryssiel",
+                    "country": "CL",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 1177233,
+                    "name": "eauikk",
+                    "country": "TW",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13127",
+            "label": "60",
+            "players": [
+                {
+                    "id": 17309439,
+                    "name": "SirGonzaxz",
+                    "country": "AR",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 7547506,
+                    "name": "qwhj79",
+                    "country": "KR",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        }
     ]
 }

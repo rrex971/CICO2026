@@ -12,7 +12,6 @@ const renderChat = view.gameChatFeed(gameChat);
 let context;
 let toastTimer;
 let twitch;
-let previewChat;
 
 function scale() {
     document.documentElement.style.setProperty('--scale', Math.min(innerWidth / 1920, innerHeight / 1080));
@@ -121,10 +120,7 @@ async function start() {
     try {
         context = await CICOBroadcast.open(render);
         ui.prepend(view.header('Gameplay', context.pool.round, () => dispatch({ type: 'reset' })));
-        if (context.preview) {
-            view.appendChat(twitchChat, 'catch_fan', 'This match is so close!', {}, true);
-            if (context.params.get('motion') !== '0') previewChat = setInterval(() => view.appendChat(twitchChat, 'viewer', 'Kappa', { emotes: '25:0-4' }, true), 5500);
-        } else twitch = CICOTwitch.connect(CICO2026.match.channel, (name, message, tags) => view.appendChat(twitchChat, name, message, tags, true));
+        twitch = view.twitchChatFeed(twitchChat, context, [['catch_fan', 'This match is so close!']]);
         window.CICOScene = { get context() { return context; }, dispatch };
     } catch (error) {
         ui.prepend(view.header('Gameplay', CICO2026.round));
@@ -134,5 +130,5 @@ async function start() {
 }
 
 addEventListener('resize', scale);
-addEventListener('pagehide', () => { clearInterval(previewChat); clearTimeout(toastTimer); twitch?.close(); });
+addEventListener('pagehide', () => { clearTimeout(toastTimer); twitch?.close(); });
 start();

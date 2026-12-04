@@ -1,6 +1,6 @@
 window.CICOTwitch = (() => {
     const emotes = new Map()
-    const rooms = new Set()
+    const rooms = new Map()
     const unescape = value => value.replace(/\\([snr:\\])/g, (_, char) => ({s: ' ', n: '\n', r: '\r', ':': ';', '\\': '\\'}[char]))
 
     function tags(line) {
@@ -11,7 +11,7 @@ window.CICOTwitch = (() => {
         }))
     }
 
-    async function loadEmotes(url) {
+    async function loadEmotes(url, target) {
         try {
             const response = await fetch(url, {signal: AbortSignal.timeout(6000)})
             if (!response.ok) return
@@ -22,7 +22,7 @@ window.CICOTwitch = (() => {
                 if (!host?.url || !file) continue
                 const base = host.url.startsWith('//') ? `https:${host.url}` : host.url
                 if (!base.startsWith('https://cdn.7tv.app/') && !base.startsWith('https://cdn.7tv.io/')) continue
-                emotes.set(emote.name, `${base}/${file.name}`)
+                target.set(emote.name, `${base}/${file.name}`)
             }
         } catch {
         }
@@ -40,6 +40,7 @@ window.CICOTwitch = (() => {
 
     function fragment(message, metadata = {}) {
         const output = document.createDocumentFragment()
+        const roomEmotes = rooms.get(metadata['room-id'])
         const characters = Array.from(message)
         const ranges = []
         for (const entry of (metadata.emotes || '').split('/')) {
@@ -51,7 +52,10 @@ window.CICOTwitch = (() => {
             }
         }
         const appendText = text => {
-            for (const token of text.split(/(\s+)/)) output.append(emotes.has(token) ? image(emotes.get(token), token) : document.createTextNode(token))
+            for (const token of text.split(/(\s+)/)) {
+                const url = roomEmotes?.get(token) || emotes.get(token)
+                output.append(url ? image(url, token) : document.createTextNode(token))
+            }
         }
         let cursor = 0
         for (const {start, end, id} of ranges.sort((a, b) => a.start - b.start)) {
@@ -71,11 +75,12 @@ window.CICOTwitch = (() => {
         let attempts = 0
         const seen = new Set()
         channel = channel.toLowerCase().replace(/^#/, '')
-        loadEmotes('https://7tv.io/v3/emote-sets/global')
+        if (!emotes.size) loadEmotes('https://7tv.io/v3/emote-sets/global', emotes)
         const open = () => {
             if (stopped || !channel) return
             socket = new WebSocket('wss://irc-ws.chat.twitch.tv:443')
             socket.addEventListener('open', () => {
+                if (stopped) return
                 attempts = 0
                 socket.send('CAP REQ :twitch.tv/tags twitch.tv/commands')
                 socket.send('PASS SCHMOOPIIE')
@@ -83,6 +88,7 @@ window.CICOTwitch = (() => {
                 socket.send(`JOIN #${channel}`)
             })
             socket.addEventListener('message', event => {
+                if (stopped) return
                 for (const line of String(event.data).split('\r\n')) {
                     if (line.startsWith('PING')) {
                         socket.send(line.replace('PING', 'PONG'))
@@ -90,8 +96,9 @@ window.CICOTwitch = (() => {
                     }
                     const metadata = tags(line)
                     if (metadata['room-id'] && !rooms.has(metadata['room-id'])) {
-                        rooms.add(metadata['room-id'])
-                        loadEmotes(`https://7tv.io/v3/users/twitch/${encodeURIComponent(metadata['room-id'])}`)
+                        const roomEmotes = new Map()
+                        rooms.set(metadata['room-id'], roomEmotes)
+                        loadEmotes(`https://7tv.io/v3/users/twitch/${encodeURIComponent(metadata['room-id'])}`, roomEmotes)
                     }
                     if (!line.includes(' PRIVMSG ') || metadata.id && seen.has(metadata.id)) continue
                     if (metadata.id) {
@@ -112,5 +119,62 @@ window.CICOTwitch = (() => {
         return {close() {stopped = true; clearTimeout(reconnect); socket?.close()}}
     }
 
-    return {connect, fragment}
+    function switchablePanel(panel, {primary, alternate, preview, onChannelChange, onMessage}) {
+        const key = `cico2026:twitch-channel:${preview ? 'preview' : 'live'}`
+        const heading = panel.querySelector('h2')
+        const label = document.createElement('span')
+        label.className = 'twitch-channel-name'
+        heading.insertBefore(label, heading.querySelector('.heading-line'))
+        panel.setAttribute('role', 'button')
+        panel.tabIndex = 0
+        let active
+        let connection
+
+        function select(channel) {
+            if (channel === active) return
+            connection?.close()
+            active = channel
+            const next = channel === primary ? alternate : primary
+            label.textContent = `#${channel}`
+            panel.setAttribute('aria-label', `Twitch chat for ${channel}. Switch to ${next}`)
+            onChannelChange()
+            if (!preview) connection = connect(channel, onMessage)
+        }
+
+        function sync() {
+            let saved
+            try { saved = localStorage.getItem(key) } catch {}
+            select(saved === alternate ? alternate : primary)
+        }
+
+        function toggle() {
+            const next = active === primary ? alternate : primary
+            try { localStorage.setItem(key, next) } catch {}
+            select(next)
+        }
+
+        function keydown(event) {
+            if (event.repeat || !['Enter', ' '].includes(event.key)) return
+            event.preventDefault()
+            event.stopPropagation()
+            toggle()
+        }
+
+        function storageChanged(event) {
+            if (event.key === key || event.key === null) sync()
+        }
+
+        panel.addEventListener('click', toggle)
+        panel.addEventListener('keydown', keydown)
+        window.addEventListener('storage', storageChanged)
+        sync()
+        return {close() {
+            panel.removeEventListener('click', toggle)
+            panel.removeEventListener('keydown', keydown)
+            window.removeEventListener('storage', storageChanged)
+            connection?.close()
+        }}
+    }
+
+    return {connect, fragment, switchablePanel}
 })()
