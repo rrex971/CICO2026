@@ -1980,5 +1980,181 @@
                 "mods": 0
             }
         ]
+    },
+    "grand-finals": {
+        "round": "Grand Finals",
+        "stageId": 1083,
+        "rules": {
+            "bestOf": 13,
+            "bans": 2
+        },
+        "maps": [
+            {
+                "slot": "NM1",
+                "title": "The Fool",
+                "keywords": [
+                    "The Fool"
+                ],
+                "badge": "custom",
+                "mods": 0
+            },
+            {
+                "slot": "NM2",
+                "title": "life flashes before weeb eyes",
+                "keywords": [
+                    "life flashes before weeb eyes"
+                ],
+                "badge": "custom",
+                "mods": 0
+            },
+            {
+                "slot": "NM3",
+                "title": "e_6 i_1 all is ref is bell is none",
+                "keywords": [
+                    "e_6 i_1 all is ref is bell is none"
+                ],
+                "badge": "original",
+                "mods": 0
+            },
+            {
+                "slot": "NM4",
+                "title": "1HOPE SNIPER",
+                "keywords": [
+                    "1HOPE SNIPER"
+                ],
+                "badge": "custom",
+                "mods": 0
+            },
+            {
+                "slot": "NM5",
+                "title": "FULL MOON",
+                "keywords": [
+                    "FULL MOON"
+                ],
+                "badge": "custom",
+                "mods": 0
+            },
+            {
+                "slot": "HD1",
+                "title": "Aventyr Till Norrland",
+                "keywords": [
+                    "Aventyr Till Norrland"
+                ],
+                "badge": "custom",
+                "mods": 8
+            },
+            {
+                "slot": "HD2",
+                "title": "Night and Day",
+                "keywords": [
+                    "Night and Day"
+                ],
+                "badge": "custom",
+                "mods": 8
+            },
+            {
+                "slot": "HD3",
+                "title": "ENC0DED : ENTR0PY",
+                "keywords": [
+                    "ENC0DED : ENTR0PY"
+                ],
+                "badge": "custom",
+                "mods": 8
+            },
+            {
+                "slot": "HR1",
+                "title": "Greed ov Saqr (feat. Xinely)",
+                "keywords": [
+                    "Greed ov Saqr (feat. Xinely)"
+                ],
+                "badge": "original",
+                "mods": 16
+            },
+            {
+                "slot": "HR2",
+                "title": "Upper Tokyo Themepark Syndrome",
+                "keywords": [
+                    "Upper Tokyo Themepark Syndrome"
+                ],
+                "badge": "custom",
+                "mods": 16
+            },
+            {
+                "id": 3807464,
+                "slot": "HR3",
+                "beatmapsetId": 1853030,
+                "artist": "ISOMERZ (DJ Raisei + seatrus)",
+                "title": "Symmetric",
+                "difficulty": "Flawless",
+                "mapper": "Zyzyx",
+                "background": "https://assets.ppy.sh/beatmaps/1853030/covers/cover.jpg",
+                "bpm": 200,
+                "length": 136000,
+                "mods": 16
+            },
+            {
+                "slot": "DT1",
+                "title": "Melissa",
+                "keywords": [
+                    "Melissa"
+                ],
+                "badge": "custom",
+                "mods": 64
+            },
+            {
+                "slot": "DT2",
+                "title": "nilit",
+                "keywords": [
+                    "nilit"
+                ],
+                "badge": "custom",
+                "mods": 64
+            },
+            {
+                "slot": "DT3",
+                "title": "Super Nuko World",
+                "keywords": [
+                    "Super Nuko World"
+                ],
+                "badge": "custom",
+                "mods": 64
+            },
+            {
+                "slot": "DT4",
+                "title": "synchronicity",
+                "keywords": [
+                    "synchronicity"
+                ],
+                "badge": "custom",
+                "mods": 64
+            },
+            {
+                "slot": "FM1",
+                "title": "Baryogenesis",
+                "keywords": [
+                    "Baryogenesis"
+                ],
+                "badge": "edit",
+                "mods": 0
+            },
+            {
+                "slot": "FM2",
+                "title": "precipitation",
+                "keywords": [
+                    "precipitation"
+                ],
+                "badge": "original",
+                "mods": 0
+            },
+            {
+                "slot": "TB",
+                "title": "Requiem",
+                "keywords": [
+                    "Requiem"
+                ],
+                "badge": "original",
+                "mods": 0
+            }
+        ]
     }
 }
