@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Add Showmatch scenes to OBS</title>
+    <style>
+        body { margin: 0; color: #523825; background: #fff9dc; font: 17px/1.5 system-ui, sans-serif; }
+        main { max-width: 36rem; margin: 8vh auto; padding: 24px; }
+        h1 { margin: 0 0 16px; line-height: 1.15; }
+        label, input { display: block; max-width: 100%; }
+        input { margin: 8px 0 18px; }
+        a { color: #684423; font-weight: 650; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Add Showmatch scenes to OBS</h1>
+        <p>Export your current collection from OBS using <strong>Scene Collection → Export</strong>. Choose that JSON file below to add 3v3 Gameplay, 4v4 Gameplay, and Mappool.</p>
+        <label for="collection">OBS scene collection export</label>
+        <input id="collection" type="file" accept=".json,application/json">
+        <p id="status" role="status"></p>
+        <p><a id="download" hidden>Download the merged collection</a></p>
+        <p>Use <strong>Scene Collection → Import</strong> in OBS to open the merged copy. Processing happens in this browser.</p>
+    </main>
+    <script src="../showmatch/geometry.js"></script>
+    <script src="add-showmatch-scenes.js"></script>
+    <script>
+        const input = document.querySelector('#collection');
+        const status = document.querySelector('#status');
+        const download = document.querySelector('#download');
+        let selection = 0;
+        input.addEventListener('change', async () => {
+            const current = ++selection;
+            const file = input.files[0];
+            if (download.href) URL.revokeObjectURL(download.href);
+            download.hidden = true;
+            status.textContent = '';
+            if (!file) return;
+            try {
+                const [raw, response] = await Promise.all([file.text(), fetch('CICO2026-portable.json')]);
+                if (!response.ok) throw new Error('Could not load the CICO2026 OBS templates.');
+                const templates = await response.json();
+                const merged = CICOShowmatchScenes.merge(JSON.parse(raw.replace(/^\uFEFF/, '')), templates);
+                if (current !== selection) return;
+                download.href = URL.createObjectURL(new Blob([JSON.stringify(merged, null, 4)], { type: 'application/json' }));
+                download.download = file.name.replace(/\.json$/i, '') + '-Showmatch.json';
+                download.hidden = false;
+                status.textContent = 'Three Showmatch scenes are ready to import.';
+            } catch (error) {
+                if (current === selection) status.textContent = error.message;
+            }
+        });
+    </script>
+</body>
+</html>

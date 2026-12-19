@@ -1996,7 +1996,20 @@
                     "The Fool"
                 ],
                 "badge": "custom",
-                "mods": 0
+                "mods": 0,
+                "id": 6058470,
+                "beatmapsetId": 2583863,
+                "artist": "Fleshgod Apocalypse",
+                "difficulty": "My Imprisonment",
+                "mapper": "SspoksS",
+                "background": "https://assets.ppy.sh/beatmaps/2583863/covers/cover.jpg",
+                "sr": 8.75,
+                "cs": 4.2,
+                "ar": 9.9,
+                "od": 9.9,
+                "hp": 3,
+                "bpm": 229.98,
+                "length": 232000
             },
             {
                 "slot": "NM2",
@@ -2005,7 +2018,20 @@
                     "life flashes before weeb eyes"
                 ],
                 "badge": "custom",
-                "mods": 0
+                "mods": 0,
+                "id": 6058939,
+                "beatmapsetId": 2670549,
+                "artist": "BilliumMoto",
+                "difficulty": "Deluge+",
+                "mapper": "Sololiquy",
+                "background": "https://assets.ppy.sh/beatmaps/2670549/covers/cover.jpg",
+                "sr": 6.87,
+                "cs": 4.2,
+                "ar": 9.9,
+                "od": 9.9,
+                "hp": 7.5,
+                "bpm": 227,
+                "length": 152000
             },
             {
                 "slot": "NM3",
@@ -2014,7 +2040,20 @@
                     "e_6 i_1 all is ref is bell is none"
                 ],
                 "badge": "original",
-                "mods": 0
+                "mods": 0,
+                "id": 6058752,
+                "beatmapsetId": 2670488,
+                "artist": "Coconami",
+                "difficulty": "cruw & Dika's ringing belfry",
+                "mapper": "Cruwev",
+                "background": "https://assets.ppy.sh/beatmaps/2670488/covers/cover.jpg",
+                "sr": 7.34,
+                "cs": 5,
+                "ar": 9,
+                "od": 9,
+                "hp": 5,
+                "bpm": 170,
+                "length": 171000
             },
             {
                 "slot": "NM4",
@@ -2023,7 +2062,20 @@
                     "1HOPE SNIPER"
                 ],
                 "badge": "custom",
-                "mods": 0
+                "mods": 0,
+                "id": 6058532,
+                "beatmapsetId": 2670451,
+                "artist": "Azusa Tadokoro",
+                "difficulty": "Jumpshoot",
+                "mapper": "Zvenx",
+                "background": "https://assets.ppy.sh/beatmaps/2670451/covers/cover.jpg",
+                "sr": 7.66,
+                "cs": 4,
+                "ar": 9.8,
+                "od": 9.8,
+                "hp": 4,
+                "bpm": 274,
+                "length": 204000
             },
             {
                 "slot": "NM5",
@@ -2032,7 +2084,20 @@
                     "FULL MOON"
                 ],
                 "badge": "custom",
-                "mods": 0
+                "mods": 0,
+                "id": 6059142,
+                "beatmapsetId": 2670595,
+                "artist": "WangleLine",
+                "difficulty": "CATHARSIS",
+                "mapper": "Bunnrei",
+                "background": "https://assets.ppy.sh/beatmaps/2670595/covers/cover.jpg",
+                "sr": 8.59,
+                "cs": 4,
+                "ar": 10,
+                "od": 10,
+                "hp": 3,
+                "bpm": 250,
+                "length": 215000
             },
             {
                 "slot": "HD1",
@@ -2041,16 +2106,42 @@
                     "Aventyr Till Norrland"
                 ],
                 "badge": "custom",
-                "mods": 8
+                "mods": 8,
+                "id": 6058443,
+                "beatmapsetId": 2670422,
+                "artist": "Rigel Theatre",
+                "difficulty": "Froide",
+                "mapper": "Dika312",
+                "background": "https://assets.ppy.sh/beatmaps/2670422/covers/cover.jpg",
+                "sr": 7.12,
+                "cs": 4.3,
+                "ar": 9,
+                "od": 9,
+                "hp": 4,
+                "bpm": 132,
+                "length": 302000
             },
             {
                 "slot": "HD2",
-                "title": "Night and Day",
+                "title": "Night And Day",
                 "keywords": [
                     "Night and Day"
                 ],
                 "badge": "custom",
-                "mods": 8
+                "mods": 8,
+                "id": 6059328,
+                "beatmapsetId": 2670638,
+                "artist": "Masako Oogami & Nobuhide Isayama",
+                "difficulty": "St. Elmo's Fire",
+                "mapper": "ExGon",
+                "background": "https://assets.ppy.sh/beatmaps/2670638/covers/cover.jpg",
+                "sr": 6.12,
+                "cs": 4.7,
+                "ar": 8.5,
+                "od": 8.5,
+                "hp": 3.3,
+                "bpm": 140.01,
+                "length": 168000
             },
             {
                 "slot": "HD3",
@@ -2059,7 +2150,20 @@
                     "ENC0DED : ENTR0PY"
                 ],
                 "badge": "custom",
-                "mods": 8
+                "mods": 8,
+                "id": 6058505,
+                "beatmapsetId": 2670437,
+                "artist": "Riprider",
+                "difficulty": "UNDER C0NTR0L (CICO Story Edit)",
+                "mapper": "SspoksS",
+                "background": "https://assets.ppy.sh/beatmaps/2670437/covers/cover.jpg",
+                "sr": 8.06,
+                "cs": 4.1,
+                "ar": 10,
+                "od": 10,
+                "hp": 6,
+                "bpm": 175,
+                "length": 140000
             },
             {
                 "slot": "HR1",
@@ -2068,7 +2172,20 @@
                     "Greed ov Saqr (feat. Xinely)"
                 ],
                 "badge": "original",
-                "mods": 16
+                "mods": 16,
+                "id": 6058462,
+                "beatmapsetId": 2670426,
+                "artist": "ArXe",
+                "difficulty": "Daletto & Mochi's Darah di Pasir",
+                "mapper": "Daletto",
+                "background": "https://assets.ppy.sh/beatmaps/2670426/covers/cover.jpg",
+                "sr": 8.97,
+                "cs": 5.72,
+                "ar": 10,
+                "od": 10,
+                "hp": 3.9,
+                "bpm": 280,
+                "length": 259000
             },
             {
                 "slot": "HR2",
@@ -2077,7 +2194,20 @@
                     "Upper Tokyo Themepark Syndrome"
                 ],
                 "badge": "custom",
-                "mods": 16
+                "mods": 16,
+                "id": 6059283,
+                "beatmapsetId": 2670619,
+                "artist": "Sleeping Pola",
+                "difficulty": "Deluge",
+                "mapper": "Spectator",
+                "background": "https://assets.ppy.sh/beatmaps/2670619/covers/cover.jpg",
+                "sr": 8.04,
+                "cs": 6.76,
+                "ar": 10,
+                "od": 10,
+                "hp": 5.85,
+                "bpm": 159,
+                "length": 185000
             },
             {
                 "id": 3807464,
@@ -2090,7 +2220,13 @@
                 "background": "https://assets.ppy.sh/beatmaps/1853030/covers/cover.jpg",
                 "bpm": 200,
                 "length": 136000,
-                "mods": 16
+                "mods": 16,
+                "badge": "",
+                "sr": 8.57,
+                "cs": 5.46,
+                "ar": 10,
+                "od": 10,
+                "hp": 4.55
             },
             {
                 "slot": "DT1",
@@ -2099,7 +2235,20 @@
                     "Melissa"
                 ],
                 "badge": "custom",
-                "mods": 64
+                "mods": 64,
+                "id": 6058943,
+                "beatmapsetId": 2670551,
+                "artist": "Porno Graffitti",
+                "difficulty": "Don't forget 3.oct.11",
+                "mapper": "Des9",
+                "background": "https://assets.ppy.sh/beatmaps/2670551/covers/cover.jpg",
+                "sr": 7.99,
+                "cs": 4,
+                "ar": 10.53,
+                "od": 10.62,
+                "hp": 6,
+                "bpm": 254.93,
+                "length": 173000
             },
             {
                 "slot": "DT2",
@@ -2108,7 +2257,20 @@
                     "nilit"
                 ],
                 "badge": "custom",
-                "mods": 64
+                "mods": 64,
+                "id": 6058513,
+                "beatmapsetId": 2670441,
+                "artist": "callasoiled",
+                "difficulty": "reinitialize",
+                "mapper": "Natsuko",
+                "background": "https://assets.ppy.sh/beatmaps/2670441/covers/cover.jpg",
+                "sr": 8.01,
+                "cs": 4.2,
+                "ar": 10.2,
+                "od": 10.28,
+                "hp": 5,
+                "bpm": 232.5,
+                "length": 107000
             },
             {
                 "slot": "DT3",
@@ -2117,7 +2279,20 @@
                     "Super Nuko World"
                 ],
                 "badge": "custom",
-                "mods": 64
+                "mods": 64,
+                "id": 6058514,
+                "beatmapsetId": 2670442,
+                "artist": "yuikonnu & ayaponzu*",
+                "difficulty": "Nya~",
+                "mapper": "Natsuko",
+                "background": "https://assets.ppy.sh/beatmaps/2670442/covers/cover.jpg",
+                "sr": 8.76,
+                "cs": 3.8,
+                "ar": 10.53,
+                "od": 10.62,
+                "hp": 5,
+                "bpm": 285,
+                "length": 145000
             },
             {
                 "slot": "DT4",
@@ -2126,7 +2301,20 @@
                     "synchronicity"
                 ],
                 "badge": "custom",
-                "mods": 64
+                "mods": 64,
+                "id": 6058516,
+                "beatmapsetId": 2670444,
+                "artist": "FictionJunction",
+                "difficulty": "Bittersweet",
+                "mapper": "Madoka Ayukawa",
+                "background": "https://assets.ppy.sh/beatmaps/2670444/covers/cover.jpg",
+                "sr": 6.9,
+                "cs": 5,
+                "ar": 9.67,
+                "od": 9.75,
+                "hp": 5,
+                "bpm": 211.5,
+                "length": 163000
             },
             {
                 "slot": "FM1",
@@ -2135,7 +2323,20 @@
                     "Baryogenesis"
                 ],
                 "badge": "edit",
-                "mods": 0
+                "mods": 0,
+                "id": 5208269,
+                "beatmapsetId": 2401778,
+                "artist": "celtix",
+                "difficulty": "Ethereal Sublimation",
+                "mapper": "Vaqu",
+                "background": "https://assets.ppy.sh/beatmaps/2401778/covers/cover.jpg",
+                "sr": 8.5,
+                "cs": 4.2,
+                "ar": 9.8,
+                "od": 9.8,
+                "hp": 4,
+                "bpm": 281,
+                "length": 243000
             },
             {
                 "slot": "FM2",
@@ -2144,7 +2345,20 @@
                     "precipitation"
                 ],
                 "badge": "original",
-                "mods": 0
+                "mods": 0,
+                "id": 6058533,
+                "beatmapsetId": 2670452,
+                "artist": "Krasper2",
+                "difficulty": "unpredict",
+                "mapper": "Dika312",
+                "background": "https://assets.ppy.sh/beatmaps/2670452/covers/cover.jpg",
+                "sr": 5.7,
+                "cs": 5,
+                "ar": 8,
+                "od": 8,
+                "hp": 5,
+                "bpm": 174,
+                "length": 157000
             },
             {
                 "slot": "TB",
@@ -2153,7 +2367,20 @@
                     "Requiem"
                 ],
                 "badge": "original",
-                "mods": 0
+                "mods": 0,
+                "id": 6058669,
+                "beatmapsetId": 2670482,
+                "artist": "ZxNX & takehirotei feat. sheirara",
+                "difficulty": "Final Testament",
+                "mapper": "-Ken",
+                "background": "https://assets.ppy.sh/beatmaps/2670482/covers/cover.jpg",
+                "sr": 9.26,
+                "cs": 4.4,
+                "ar": 9.9,
+                "od": 9.9,
+                "hp": 4,
+                "bpm": 211,
+                "length": 362000
             }
         ]
     }

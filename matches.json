@@ -1746,5 +1746,117 @@
                 }
             ]
         }
+    ],
+    "grand-finals": [
+        {
+            "id": "13189",
+            "label": "61",
+            "players": [
+                {
+                    "id": 17309439,
+                    "name": "SirGonzaxz",
+                    "country": "AR",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 5297904,
+                    "name": "Boltico",
+                    "country": "PE",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13187",
+            "label": "62A",
+            "players": [
+                {
+                    "id": 7547506,
+                    "name": "qwhj79",
+                    "country": "KR",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 17309439,
+                    "name": "SirGonzaxz",
+                    "country": "AR",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13188",
+            "label": "62B",
+            "players": [
+                {
+                    "id": 7547506,
+                    "name": "qwhj79",
+                    "country": "KR",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 5297904,
+                    "name": "Boltico",
+                    "country": "PE",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13190",
+            "label": "63A",
+            "players": [
+                {
+                    "id": 17309439,
+                    "name": "SirGonzaxz",
+                    "country": "AR",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 7547506,
+                    "name": "qwhj79",
+                    "country": "KR",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        },
+        {
+            "id": "13191",
+            "label": "63B",
+            "players": [
+                {
+                    "id": 5297904,
+                    "name": "Boltico",
+                    "country": "PE",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                },
+                {
+                    "id": 7547506,
+                    "name": "qwhj79",
+                    "country": "KR",
+                    "score": null,
+                    "accuracy": null,
+                    "misses": null
+                }
+            ]
+        }
     ]
 }

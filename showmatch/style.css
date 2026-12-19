@@ -1,0 +1,32 @@
+.showmatch .player-avatar { display: none; }
+.showmatch .player-copy { padding-left: 12px; }
+.showmatch .player-panel.side-1 .player-copy { padding-right: 12px; }
+.showmatch-gameplay .capture-placeholder .candy-mark { width: 52px; height: 34px; }
+.showmatch-gameplay .score-card { top: calc(var(--showmatch-score-y) + 26px); height: 42px; }
+.showmatch-gameplay .score-number { font-size: 40px; }
+.showmatch-gameplay .score-comparison { top: var(--showmatch-score-y); height: 22px; }
+.showmatch-gameplay #score-gap { top: 24px; }
+.showmatch-gameplay .match-chat {
+    top: var(--showmatch-chat-y);
+    height: calc(1058px - var(--showmatch-chat-y));
+}
+
+.showmatch-client-label {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    height: 30px;
+    padding: 0 12px;
+    border: 1px solid var(--caramel);
+    border-radius: var(--chip-radius);
+    background: var(--cream);
+    color: var(--player-color);
+    font-size: 19px;
+    line-height: 1;
+}
+
+.showmatch-client-label.side-1 { flex-direction: row-reverse; }
+.showmatch-client-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.showmatch-client-score { flex: 0 0 auto; color: var(--chocolate); font-variant-numeric: tabular-nums; }
