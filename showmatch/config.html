@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Showmatch configuration</title>
+    <style>
+        body { margin: 0; color: #523825; background: #fff9dc; font: 17px/1.5 system-ui, sans-serif; }
+        main { max-width: 36rem; margin: 8vh auto; padding: 24px; }
+        h1 { margin: 0 0 16px; line-height: 1.15; }
+        fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+        label { display: block; margin-top: 14px; font-weight: 650; }
+        input { box-sizing: border-box; width: 100%; padding: 8px 10px; margin-top: 4px; border: 1px solid #a87b55; border-radius: 6px; color: inherit; background: #fffdfa; font: inherit; }
+        .picture-control { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: start; margin-top: 4px; }
+        .picture-preview { width: 72px; height: 72px; object-fit: contain; border: 1px solid #a87b55; border-radius: 6px; background: #fffdfa; }
+        button { padding: 8px 14px; border: 1px solid #79553b; border-radius: 6px; color: #fff9dc; background: #79553b; font: inherit; cursor: pointer; }
+        button:disabled { opacity: .55; cursor: default; }
+        a { color: #684423; font-weight: 650; }
+        .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+        #use-lobby, .remove-picture { color: #523825; background: transparent; }
+        .remove-picture { margin-top: 8px; padding: 4px 10px; font-size: .9rem; }
+        #status { min-height: 1.5em; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Showmatch configuration</h1>
+        <p>Set the names and pictures for both Showmatch gameplay layouts and Mappool. Leave a name blank to use that side’s osu! lobby name.</p>
+        <p>Choose optional team pictures to resize and preview before saving.</p>
+        <form id="team-names">
+            <fieldset disabled aria-label="Showmatch team settings">
+                <label for="left-team">Left team</label>
+                <input id="left-team" name="left" type="text" maxlength="60" autocomplete="off">
+                <label for="left-picture">Left team picture</label>
+                <div class="picture-control" data-picture="leftPicture">
+                    <div>
+                        <input id="left-picture" type="file" accept="image/*">
+                        <button class="remove-picture" type="button" aria-label="Remove left team picture" hidden>Remove picture</button>
+                    </div>
+                    <img class="picture-preview" alt="Left team picture preview" referrerpolicy="no-referrer" hidden>
+                </div>
+                <label for="right-team">Right team</label>
+                <input id="right-team" name="right" type="text" maxlength="60" autocomplete="off">
+                <label for="right-picture">Right team picture</label>
+                <div class="picture-control" data-picture="rightPicture">
+                    <div>
+                        <input id="right-picture" type="file" accept="image/*">
+                        <button class="remove-picture" type="button" aria-label="Remove right team picture" hidden>Remove picture</button>
+                    </div>
+                    <img class="picture-preview" alt="Right team picture preview" referrerpolicy="no-referrer" hidden>
+                </div>
+                <div class="actions">
+                    <button type="submit">Save settings</button>
+                    <button id="use-lobby" type="button">Use lobby names</button>
+                </div>
+            </fieldset>
+        </form>
+        <p id="status" role="status">Loading settings…</p>
+        <p><a href="../obs/add-showmatch-scenes.html">Add Showmatch scenes to OBS</a></p>
+    </main>
+    <script src="settings.js" defer></script>
+    <script src="config.js" defer></script>
+</body>
+</html>

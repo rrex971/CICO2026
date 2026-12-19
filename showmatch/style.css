@@ -1,4 +1,5 @@
-.showmatch .player-avatar { display: none; }
+.showmatch .player-avatar:not(.has-team-picture) { display: none; }
+.showmatch .player-avatar .team-picture { object-fit: contain; background: var(--surface-muted); }
 .showmatch .player-copy { padding-left: 12px; }
 .showmatch .player-panel.side-1 .player-copy { padding-right: 12px; }
 .showmatch-gameplay .capture-placeholder .candy-mark { width: 52px; height: 34px; }

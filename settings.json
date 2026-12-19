@@ -1,0 +1,30 @@
+[
+    {
+        "uniqueID": "showmatchLeftTeam",
+        "type": "text",
+        "title": "Showmatch left team",
+        "description": "Leave blank to use the multiplayer lobby name.",
+        "value": ""
+    },
+    {
+        "uniqueID": "showmatchRightTeam",
+        "type": "text",
+        "title": "Showmatch right team",
+        "description": "Leave blank to use the multiplayer lobby name.",
+        "value": ""
+    },
+    {
+        "uniqueID": "showmatchLeftPicture",
+        "type": "text",
+        "title": "Showmatch left team picture",
+        "description": "Choose a picture on the Showmatch configuration page.",
+        "value": ""
+    },
+    {
+        "uniqueID": "showmatchRightPicture",
+        "type": "text",
+        "title": "Showmatch right team picture",
+        "description": "Choose a picture on the Showmatch configuration page.",
+        "value": ""
+    }
+]
